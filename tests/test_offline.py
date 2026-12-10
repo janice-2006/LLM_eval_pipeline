@@ -53,6 +53,34 @@ def test_successful_chat_response_is_cached(monkeypatch, tmp_path):
     assert llm.STATS["cache_hits"] == 1
 
 
+def test_chat_retries_transient_server_errors(monkeypatch, tmp_path):
+    class TransientServerError(Exception):
+        pass
+
+    response = SimpleNamespace(
+        choices=[SimpleNamespace(message=SimpleNamespace(content="recovered"))],
+        usage=None,
+    )
+    create = Mock(side_effect=[TransientServerError()] * 3 + [response])
+    fake_client = SimpleNamespace(
+        chat=SimpleNamespace(completions=SimpleNamespace(create=create))
+    )
+    monkeypatch.setattr(llm, "client", fake_client)
+    monkeypatch.setattr(llm, "InternalServerError", TransientServerError)
+    monkeypatch.setattr(llm, "USE_CACHE", True)
+    monkeypatch.setattr(llm, "CACHE_FILE", tmp_path / "cache.jsonl")
+    monkeypatch.setattr(llm, "_cache", {})
+    monkeypatch.setattr(llm, "_last_call", [0.0])
+    monkeypatch.setattr(llm, "MIN_INTERVAL", 0)
+    monkeypatch.setattr(llm, "STATS", {"api_calls": 0, "cache_hits": 0})
+    monkeypatch.setattr(llm.time, "sleep", lambda _: None)
+
+    result = llm.chat_full("system", "question", model="test-model")
+
+    assert result["text"] == "recovered"
+    assert create.call_count == 4
+
+
 def test_evaluation_stops_after_first_case_error(monkeypatch, tmp_path):
     evaluated = []
 
