@@ -30,7 +30,7 @@ client = OpenAI(
 MODEL = os.getenv("MODEL", "gemini-3.1-flash-lite")
 PROMPT_VERSION = os.getenv("PROMPT_VERSION", "v1")   # default for the API / plain pytest runs
 MIN_INTERVAL = float(os.getenv("MIN_INTERVAL", "4"))  # seconds between real API calls (~15/min)
-MAX_RETRIES = int(os.getenv("MAX_RETRIES", "3"))
+MAX_RETRIES = int(os.getenv("MAX_RETRIES", "4"))
 USE_CACHE = os.getenv("NO_CACHE", "0") != "1"
 CACHE_FILE = ROOT / ".llm_cache.jsonl"
 
