@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+.deepeval/
+calibration/*.csv
+.llm_cache.jsonl
+runs/

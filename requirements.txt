@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+deepeval
+google-genai
+pytest
+sqlalchemy
+pymysql
+cryptography
+streamlit
+scikit-learn
+pandas
+matplotlib
+pytest-rerunfailures
+pytest-timeout
+pywin32; sys_platform == "win32"

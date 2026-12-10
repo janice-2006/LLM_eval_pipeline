@@ -1,0 +1,330 @@
+[
+  {
+    "question": "What is the minimum attendance required in each course?",
+    "context": "A student must maintain a minimum attendance record of at least 75% in individual courses. (i) Without the minimum attendance of 75%, in any course, students become ineligible to appear for the end semester examination in that course. (ii) His / Her registration for that course will be treated as cancelled, and he/she shall be awarded 'I' grade (I stands for Incomplete or registration cancelled for want of minimum attendance) in that course. This grade shall appear in the grade card until the course is successfully completed.",
+    "expected": "At least 75% in each individual course; below that the student cannot write the end semester exam for that course and gets an 'I' grade.",
+    "source": "R7.3",
+    "must_include": [
+      "75%"
+    ]
+  },
+  {
+    "question": "What attendance code is given to a student with 88% attendance?",
+    "context": "R 7.2 Attendance Percentage & Code: The percentage of attendance, calculated up to the last instruction day, will be indicated by a code as follows: attendance rounded to 95% and above: code H; 85 to 94%: code 9; 75 to 84%: code 8; below 75%: code L.",
+    "expected": "Code 9 (85 to 94%).",
+    "source": "R7.2",
+    "must_include": [
+      "9"
+    ]
+  },
+  {
+    "question": "What is the maximum attendance condonation that can be granted?",
+    "context": "R 7.5 Condonation of Attendance: In rare and genuine cases, a committee consisting of Head of the Department and Senior Faculty members of the concerned department will examine the case, based on the documents submitted by the student, facts and circumstances. Assessment will be done, by the committee, on the merit of the case and spell out their recommendation to the Dean CET. Based on the recommendation of the committee, Dean CET may then give condonation of attendance, only if he deems it fit and deserving but in any case, the condonation cannot exceed 10%.",
+    "expected": "Condonation cannot exceed 10%, and it is given by the Dean CET on the committee's recommendation only in rare and genuine cases.",
+    "source": "R7.5",
+    "must_include": [
+      "10%"
+    ]
+  },
+  {
+    "question": "What letter grade and grade points does a student get for scoring 85 marks?",
+    "context": "R 8.1 Letter grades, grade points and mark ranges: O (Outstanding) 10 points, 91-100; A+ (Excellent) 9 points, 81-90; A (Very Good) 8 points, 71-80; B+ (Good) 7 points, 61-70; B (Above average) 6 points, 56-60; C (Average) 5 points, 50-55; F (Fail) 0 points, below 50, failure due to insufficient marks in the course; Ab (Absent) 0 points, failure due to non-appearance in examination; I (Incomplete) 0 points, failure due to insufficient attendance in the course. (c) A student is considered to have successfully completed a course and earned the credits if he / she secured a letter grade other than 'F' or 'Ab' or 'I' in that course. (d) A course successfully completed cannot be repeated.",
+    "expected": "A+ (Excellent) with 9 grade points.",
+    "source": "R8.1",
+    "must_include": [
+      "a+",
+      "9"
+    ]
+  },
+  {
+    "question": "What is required to pass a course?",
+    "context": "R 8.2 Method of Awarding Letter Grades: The internal marks awarded to the students are first normalized and combined with the normalized marks of end-semester final examination. To 'Pass' a course with earnable credits a student has to score a minimum of 50% of the total normalized marks secured in both the continuous learning assessments and the end-semester final examination.",
+    "expected": "A minimum of 50% of the total normalized marks from the continuous learning assessments and the end-semester exam combined.",
+    "source": "R8.2",
+    "must_include": [
+      "50%"
+    ]
+  },
+  {
+    "question": "How is the equivalent percentage calculated from CGPA?",
+    "context": "R 8.6 (iii) The SGPA and CGPA shall be rounded off to 2 decimal points and reported in the transcripts. R 8.7 Equivalent Percentage Calculation: Normally CGPA score is reflected in the grade sheet. The equivalent percentage of marks for CGPA shall be calculated as follows: Equivalent Percentage of marks = (CGPA * 10)",
+    "expected": "Equivalent percentage = CGPA x 10.",
+    "source": "R8.7",
+    "must_include": [
+      "10"
+    ]
+  },
+  {
+    "question": "What is the maximum number of semesters allowed to complete a B.Tech degree?",
+    "context": "R 5.1 Semester Duration: Each semester of study shall normally consist of 90 working days or 450 hours inclusive of end-semester final examinations. A student may complete the programme at a slower pace by taking more time but in any case, not more than the semesters specified below for each programme excluding semesters withdrawn on medical grounds etc. In compliance with the rules and norms of UGC, no student will be allowed to complete the Programme in less than the minimum duration specified for each Programme. (i) Diploma - 6 full semesters with maximum of 10 semesters (ii) B.Tech Degree - 8 full semesters with maximum of 12 semesters (iii) M.Tech (Integrated) Degree - 10 full semesters with maximum of 14 semesters",
+    "expected": "12 semesters (the normal duration is 8), excluding semesters withdrawn on medical grounds.",
+    "source": "R5.1",
+    "must_include": [
+      "12"
+    ]
+  },
+  {
+    "question": "For how long can a student temporarily withdraw from the programme?",
+    "context": "R 5.2 Temporary withdrawal from the programme: A student may be permitted by the Dean CET to withdraw from the programme for a semester or longer for reasons of ill health or other valid reasons. Normally a student will be permitted to discontinue from the programme only for a maximum continuous period of two semesters or the aggregate of individual discontinuation not exceeding two semesters.",
+    "expected": "Normally a maximum of two continuous semesters, or an aggregate of individual discontinuations not exceeding two semesters, with the Dean CET's permission.",
+    "source": "R5.2",
+    "must_include": [
+      "2"
+    ]
+  },
+  {
+    "question": "How many credits are required for the award of the B.Tech degree?",
+    "context": "R 8.10 A student shall be declared eligible for the award of the M.Tech (Integrated) if he/she has registered and successfully completed the courses and Specialization project as per the curriculum and obtained an aggregate of learning credits totalling 210 credits. R 8.11 A student shall be declared eligible for the award of the B.Tech if he/she has registered and successfully completed the courses and Major Project as per the curriculum and obtained an aggregate of learning credits totalling 160 credits, acquired the required credits within the stipulated time duration, and has no disciplinary action pending. R 8.12 A student shall be declared eligible for the award of Diploma if he/she has registered and successfully completed the courses as per the curriculum and obtained an aggregate of learning credits totalling 127 credits.",
+    "expected": "160 credits.",
+    "source": "R8.11",
+    "must_include": [
+      "160"
+    ]
+  },
+  {
+    "question": "How many credits are required to get a Diploma?",
+    "context": "R 8.10 A student shall be declared eligible for the award of the M.Tech (Integrated) if he/she has registered and successfully completed the courses and Specialization project as per the curriculum and obtained an aggregate of learning credits totalling 210 credits. R 8.11 A student shall be declared eligible for the award of the B.Tech if he/she has registered and successfully completed the courses and Major Project as per the curriculum and obtained an aggregate of learning credits totalling 160 credits, acquired the required credits within the stipulated time duration, and has no disciplinary action pending. R 8.12 A student shall be declared eligible for the award of Diploma if he/she has registered and successfully completed the courses as per the curriculum and obtained an aggregate of learning credits totalling 127 credits.",
+    "expected": "127 credits.",
+    "source": "R8.12",
+    "must_include": [
+      "127"
+    ]
+  },
+  {
+    "question": "What are the eligibility criteria to pursue a Minor?",
+    "context": "R 8.13 Minor certification: Minor is an option rather than a requirement for B.Tech or Integrated M.Tech students, earning additional credits ranging from 18 to 20. Students are permitted to choose only one Minor. This Minor certification is not eligible for students who opt for early exit for a Diploma. A student will be permitted to pursue a Minor, if and only if, he / she fulfils the following criteria: a) Must have secured a minimum of 7.0 CGPA upto semester-V b) There must NOT be any standing arrears / Backlogs. c) Must be in the active rolls of the department without any break of study or disciplinary action pending against the student d) Must have NO outstanding fee dues",
+    "expected": "Minimum 7.0 CGPA up to semester V, no standing arrears, active on rolls with no break of study or pending disciplinary action, and no outstanding fee dues.",
+    "source": "R8.13",
+    "must_include": [
+      "7"
+    ]
+  },
+  {
+    "question": "What is needed to get a B.Tech Honors degree?",
+    "context": "R 8.14 B.Tech Honors Degree: Students who consistently maintain CGPA 8.5 and above along with no history of arrears will get a Honors Degree by earning additional 12 credits from the professional electives and / or research and / or Co-Curricular and / or Extra-Curricular, and / or Extra Mural activities, conforming to the approved guidelines prescribed by the College of Engineering & Technology. It is applicable from Semester-IV onwards. This clause is not applicable for students who opt for early exit for a Diploma.",
+    "expected": "Consistently maintain CGPA 8.5 or above with no history of arrears and earn 12 additional credits; applicable from semester IV onwards.",
+    "source": "R8.14",
+    "must_include": [
+      "8.5",
+      "12"
+    ]
+  },
+  {
+    "question": "How many MOOC courses can a student take instead of electives?",
+    "context": "R 2.5 Instead of Open Electives / Professional Electives, students will have a choice of choosing maximum of 4 MOOC courses (8 weeks or 12 weeks) from approved platforms like NPTEL / Coursera to acquire those credits starting from 4th semester. The list of MOOC courses that a student can take MUST be approved by the concerned department.",
+    "expected": "A maximum of 4 MOOC courses (8 or 12 weeks) from approved platforms like NPTEL/Coursera, starting from the 4th semester, approved by the department.",
+    "source": "R2.5",
+    "must_include": [
+      "4"
+    ]
+  },
+  {
+    "question": "How long is the Semester Internship and when is it done?",
+    "context": "R 2.7 (i) Students can undergo Semester Internship either in an Industry or in a Research Centre or Specialised laboratories in a higher educational institution for a duration of 12 to 15 weeks during the Eighth semester, duly approved by the department Project Review Committee / Panel. All internships MUST be approved by the department. (v) Students who wish to continue for M.Tech (Integrated) programme will NOT be permitted to undergo Semester Internships, because they must study few core courses during the Eighth semester, along with the Major Project.",
+    "expected": "12 to 15 weeks, during the eighth semester.",
+    "source": "R2.7",
+    "must_include": [
+      "12",
+      "15"
+    ]
+  },
+  {
+    "question": "What is the deadline for late registration?",
+    "context": "R 3.3 Late Registration / Enrollment: Late Registration / enrollment will not be encouraged. If, for any compelling reason like illness, etc., a student is unable to register / enroll on the day of registration / enrollment, he/she can register / enroll after obtaining special permission from the respective Heads of Department and should be done not later than two weeks from the commencement of classes.",
+    "expected": "Not later than two weeks from the commencement of classes, and only with special permission from the Head of Department for a compelling reason.",
+    "source": "R3.3",
+    "must_include": [
+      "2"
+    ]
+  },
+  {
+    "question": "What is the medium of instruction?",
+    "context": "R 4.1 Medium of Instruction: English is the medium of instruction, including for examination and project report. R 4.2 Mode of Instruction: The mode of instruction shall be through physical mode / blended (online / offline) mode, depending on the nature of the course and / or the guidelines of the statutory bodies or the Government. The annual tuition fee for the programme remains the same irrespective of the mode of instruction.",
+    "expected": "English, including for examinations and project reports.",
+    "source": "R4.1",
+    "must_include": [
+      "english"
+    ]
+  },
+  {
+    "question": "What is the weightage of internal assessment and end semester exam in a theory course?",
+    "context": "R 4.6 (ii) Theory Courses (T): This type of course will be a pure theory based course, in which classroom teaching will happen along with all internal assessments assessed by the faculty. At the end of the semester, there will be an end semester examination. Student learning shall be assessed with a weightage of 60% for internal assessment and 40% for end semester examination.",
+    "expected": "60% internal assessment and 40% end semester examination.",
+    "source": "R4.6",
+    "must_include": [
+      "60%",
+      "40%"
+    ]
+  },
+  {
+    "question": "Which answer scripts can be reviewed after results?",
+    "context": "R 8.4 Re-view of Answer scripts: In case any student feels aggrieved on the final outcome of the learning assessment in any THEORY course (Descriptive component only), the student shall apply to the Controller of Examinations, along with the prescribed fee, for the review of only the end-semester final examination answer scripts, within the stipulated time after the announcement of the results of the examinations. If any discrepancy is noticed during review the same shall be rectified and the originally awarded grade would be accordingly amended.",
+    "expected": "Only end-semester exam answer scripts of theory courses (descriptive component only), by applying to the Controller of Examinations with the prescribed fee.",
+    "source": "R8.4",
+    "must_include": [
+      "theory"
+    ]
+  },
+  {
+    "question": "Can a student withdraw from a summer semester course after registering?",
+    "context": "R 3.5 (i) Summer semester courses will be offered based on the following: a) Summer semester courses may be announced after the publication of results, by the respective School/Department, with the approval of the Dean(CET) b) Student has to register for the Summer semester course and pay the prescribed fee within the specified time limit. c) Withdrawal from Summer semester courses is not permitted d) These courses will be conducted for 7 to 8 weeks during summer vacation e) A student has to obtain a minimum of 75% attendance in each of these courses.",
+    "expected": "No, withdrawal from summer semester courses is not permitted.",
+    "source": "R3.5",
+    "must_include": [
+      "no|not"
+    ]
+  },
+  {
+    "question": "Can a student repeat a course they have already passed to improve their grade?",
+    "context": "R 8.1 Letter grades, grade points and mark ranges: O (Outstanding) 10 points, 91-100; A+ (Excellent) 9 points, 81-90; A (Very Good) 8 points, 71-80; B+ (Good) 7 points, 61-70; B (Above average) 6 points, 56-60; C (Average) 5 points, 50-55; F (Fail) 0 points, below 50, failure due to insufficient marks in the course; Ab (Absent) 0 points, failure due to non-appearance in examination; I (Incomplete) 0 points, failure due to insufficient attendance in the course. (c) A student is considered to have successfully completed a course and earned the credits if he / she secured a letter grade other than 'F' or 'Ab' or 'I' in that course. (d) A course successfully completed cannot be repeated.",
+    "expected": "No, a course successfully completed cannot be repeated.",
+    "source": "R8.1",
+    "must_include": [
+      "no|not|cannot"
+    ]
+  },
+  {
+    "question": "Can a student with 70% attendance in a course write the end semester exam?",
+    "context": "A student must maintain a minimum attendance record of at least 75% in individual courses. (i) Without the minimum attendance of 75%, in any course, students become ineligible to appear for the end semester examination in that course. (ii) His / Her registration for that course will be treated as cancelled, and he/she shall be awarded 'I' grade (I stands for Incomplete or registration cancelled for want of minimum attendance) in that course. This grade shall appear in the grade card until the course is successfully completed. R 7.5 Condonation of Attendance: In rare and genuine cases, a committee consisting of Head of the Department and Senior Faculty members of the concerned department will examine the case, based on the documents submitted by the student, facts and circumstances. Assessment will be done, by the committee, on the merit of the case and spell out their recommendation to the Dean CET. Based on the recommendation of the committee, Dean CET may then give condonation of attendance, only if he deems it fit and deserving but in any case, the condonation cannot exceed 10%.",
+    "expected": "Not by default: below 75% makes them ineligible and they get an 'I' grade. Only in rare and genuine cases can the Dean CET grant condonation on the committee's recommendation, and it cannot exceed 10%.",
+    "source": "R7.3+R7.5",
+    "type": "tricky",
+    "must_include": [
+      "10%"
+    ]
+  },
+  {
+    "question": "A student finishes B.Tech in 8 semesters with CGPA 8.3 but had an F grade in semester 3 that was cleared later. What class is awarded?",
+    "context": "R 8.8 (ii) B.Tech Degree with Class/Distinction. Students who successfully complete the Programme within the time duration of 8 semesters: CGPA >= 5.0 & < 6.0: Second Class; CGPA >= 6.0 & < 8.0: First Class; CGPA >= 8.0 (without 'Ab' or 'F' or 'I' or 'temporary withdrawal' in any Semester): First Class with Distinction; CGPA >= 8.0 (with 'Ab' or 'F' or 'I' in any Semester but obtained pass grade subsequently): First Class. Students who cannot complete the Programme in 8 semesters but complete it successfully within 9 semesters: CGPA >= 5.0 & < 6.0: Second Class; CGPA >= 6.0: First Class. Students who cannot complete the Programme in 9 semesters but complete it successfully within 12 semesters: CGPA >= 5.5: Second Class.",
+    "expected": "First Class, not First Class with Distinction, because of the earlier F grade.",
+    "source": "R8.8",
+    "type": "tricky",
+    "must_include": [
+      "first class"
+    ]
+  },
+  {
+    "question": "A student completes B.Tech in 9 semesters with CGPA 8.6. What class is awarded?",
+    "context": "R 8.8 (ii) B.Tech Degree with Class/Distinction. Students who successfully complete the Programme within the time duration of 8 semesters: CGPA >= 5.0 & < 6.0: Second Class; CGPA >= 6.0 & < 8.0: First Class; CGPA >= 8.0 (without 'Ab' or 'F' or 'I' or 'temporary withdrawal' in any Semester): First Class with Distinction; CGPA >= 8.0 (with 'Ab' or 'F' or 'I' in any Semester but obtained pass grade subsequently): First Class. Students who cannot complete the Programme in 8 semesters but complete it successfully within 9 semesters: CGPA >= 5.0 & < 6.0: Second Class; CGPA >= 6.0: First Class. Students who cannot complete the Programme in 9 semesters but complete it successfully within 12 semesters: CGPA >= 5.5: Second Class.",
+    "expected": "First Class; distinction is only for completion within 8 semesters.",
+    "source": "R8.8",
+    "type": "tricky",
+    "must_include": [
+      "first class"
+    ]
+  },
+  {
+    "question": "A student with CGPA 9.6 in semester V wants to take a self-learning elective. Is this allowed now?",
+    "context": "R 3.8 Guided study / Self-Learning: Students who maintain CGPA 9.5 and above will have the flexibility of self-learning an existing approved elective courses with prior permission from department starting from Semester-VI. The maximum number of such courses that a student will be permitted by the Department will be TWO for the entire programme. This will be guided and assessed by faculty, and students will have to undertake all assessments and must appear for end semester examinations. This will be counted for CGPA.",
+    "expected": "Not yet; self-learning is allowed only from semester VI (with CGPA 9.5+ and department permission), up to a maximum of two courses.",
+    "source": "R3.8",
+    "type": "tricky",
+    "must_include": [
+      "6|vi"
+    ]
+  },
+  {
+    "question": "How many credits does a course with 3 lecture hours, 1 tutorial hour and 2 practice hours per week carry?",
+    "context": "R 2.3 At College of Engineering and Technology, Learning Credits are earned by the learner based on the following pattern: 1 Hour of learning from a Lecture Session per week (L): 1 credit; 1 Hour of learning from a Tutorial Session per week (T): 1 credit; 1 Hour of learning from a Practice Session per week (P): 0.5 credit. (1 Hour of learning is usually a 50-60 minute duration)",
+    "expected": "5 credits (3 + 1 + 2 x 0.5).",
+    "source": "R2.3",
+    "type": "tricky",
+    "must_include": [
+      "5"
+    ]
+  },
+  {
+    "question": "Can a lateral entry student exit with a Diploma after the 6th semester?",
+    "context": "R 1.5 Admissions under Lateral Entry Scheme: Under the Lateral entry scheme of Admissions, eligible candidates are admitted directly to the 3rd semester of any B.Tech./M.Tech (Integrated) programme offered by SRMIST. The students admitted under lateral entry must register and undergo bridge courses in Mathematics, Physics and Chemistry during the III and IV semester of B.Tech. They can exit only with a B.Tech or M.Tech (Integrated) degree.",
+    "expected": "No, lateral entry students can exit only with a B.Tech or M.Tech (Integrated) degree.",
+    "source": "R1.5",
+    "type": "tricky",
+    "must_include": [
+      "no|not|only"
+    ]
+  },
+  {
+    "question": "What happens if a student drops an elective in the 3rd week of the semester?",
+    "context": "R 3.7 Adding and dropping courses: This is applicable only to Professional Elective and Open Elective courses. (i) A student may withdraw from an elective course without academic penalty only during the first 2 weeks of the semester. (ii) Registering for a new elective course is permitted only during the first two weeks of the semester. (iii) If an elective course is dropped within the first two weeks of the commencement of classes, the dropped course does not appear in the academic transcript. In case, the course is dropped any time after 2 weeks unilaterally by the student, for reasons whatsoever, it will be recorded with a mark of 'Ab' or 'I' as applicable",
+    "expected": "Since it is after the first 2 weeks, the course is recorded with 'Ab' or 'I' as applicable instead of disappearing from the transcript.",
+    "source": "R3.7",
+    "type": "tricky",
+    "must_include": [
+      "ab"
+    ]
+  },
+  {
+    "question": "A student who opts for the Diploma exit has CGPA 9.0. Can they get a Minor or Honors?",
+    "context": "R 8.13 Minor certification: Minor is an option rather than a requirement for B.Tech or Integrated M.Tech students, earning additional credits ranging from 18 to 20. Students are permitted to choose only one Minor. This Minor certification is not eligible for students who opt for early exit for a Diploma. A student will be permitted to pursue a Minor, if and only if, he / she fulfils the following criteria: a) Must have secured a minimum of 7.0 CGPA upto semester-V b) There must NOT be any standing arrears / Backlogs. c) Must be in the active rolls of the department without any break of study or disciplinary action pending against the student d) Must have NO outstanding fee dues R 8.14 B.Tech Honors Degree: Students who consistently maintain CGPA 8.5 and above along with no history of arrears will get a Honors Degree by earning additional 12 credits from the professional electives and / or research and / or Co-Curricular and / or Extra-Curricular, and / or Extra Mural activities, conforming to the approved guidelines prescribed by the College of Engineering & Technology. It is applicable from Semester-IV onwards. This clause is not applicable for students who opt for early exit for a Diploma.",
+    "expected": "No, neither the Minor certification nor the Honors degree is available to students who opt for early exit with a Diploma.",
+    "source": "R8.13+R8.14",
+    "type": "tricky",
+    "must_include": [
+      "no|not|neither"
+    ]
+  },
+  {
+    "question": "What is the annual tuition fee for B.Tech?",
+    "context": "R 4.1 Medium of Instruction: English is the medium of instruction, including for examination and project report. R 4.2 Mode of Instruction: The mode of instruction shall be through physical mode / blended (online / offline) mode, depending on the nature of the course and / or the guidelines of the statutory bodies or the Government. The annual tuition fee for the programme remains the same irrespective of the mode of instruction.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R4.2",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "How much is the fee for reviewing an answer script?",
+    "context": "R 8.4 Re-view of Answer scripts: In case any student feels aggrieved on the final outcome of the learning assessment in any THEORY course (Descriptive component only), the student shall apply to the Controller of Examinations, along with the prescribed fee, for the review of only the end-semester final examination answer scripts, within the stipulated time after the announcement of the results of the examinations. If any discrepancy is noticed during review the same shall be rectified and the originally awarded grade would be accordingly amended.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R8.4",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "What is the last date to register for summer semester courses?",
+    "context": "R 3.5 (i) Summer semester courses will be offered based on the following: a) Summer semester courses may be announced after the publication of results, by the respective School/Department, with the approval of the Dean(CET) b) Student has to register for the Summer semester course and pay the prescribed fee within the specified time limit. c) Withdrawal from Summer semester courses is not permitted d) These courses will be conducted for 7 to 8 weeks during summer vacation e) A student has to obtain a minimum of 75% attendance in each of these courses.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R3.5",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "How many credits is the Semester Internship worth?",
+    "context": "R 2.7 (i) Students can undergo Semester Internship either in an Industry or in a Research Centre or Specialised laboratories in a higher educational institution for a duration of 12 to 15 weeks during the Eighth semester, duly approved by the department Project Review Committee / Panel. All internships MUST be approved by the department. (v) Students who wish to continue for M.Tech (Integrated) programme will NOT be permitted to undergo Semester Internships, because they must study few core courses during the Eighth semester, along with the Major Project.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R2.7",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "What is the minimum SRMJEEE score needed for admission to CSE?",
+    "context": "R 1.3 SRMJEEE (UG) is a common entrance examination conducted across India annually by SRMIST for all those seeking admission to Engineering programmes offered by SRMIST. The eligibility for appearing for SRMJEEE, the format, and other details shall be mentioned in the application form and would be decided by the Admissions Committee for the respective year of admission. R 1.4 The Admission Committee will prepare a merit list based on the marks scored by the candidates in the SRMJEEE and call / allot the applicants, in the merit order, for counselling. Seats are allotted based on applicant's interest and seat availability.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R1.3",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "How many marks are deducted for late submission of a lab record?",
+    "context": "R 4.6 (iv) Laboratory / Practical Courses (L): The assessment in a laboratory course will be based on manner or effectiveness of carrying out experiments, such as observations, collection of data, analysis, interpretation of results, inferences, performance in viva voce examinations, timely submission of record work done, and an end semester exam that contains an experiment and / or a written examination. It is obligatory to maintain a laboratory record as prescribed by the course instructor. CLA-1 (average of first cycle experiments) carries 30%, CLA-2 (average of second cycle experiments) carries 30%, and the practical examination carries 40% weightage.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R4.6",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "Who is the current Dean of the College of Engineering and Technology?",
+    "context": "The office of The Dean, College of Engineering and Technology is responsible for the implementation of the decisions taken on academic matters by the Academic Council. The office receives, processes and maintains all records relating to the programmes including curricula, courses offered, academic calendar, registration, leave, assessments, and grades. Students can get information for various academic programmes, rules and regulations from the office of Dean, College of Engineering and Technology.",
+    "expected": "I don't know based on the provided context.",
+    "source": "Dean office",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "Is a Diploma student allowed to rejoin later to complete the B.Tech degree?",
+    "context": "R 5.3 Exit option and award of Diploma: Students who join the 4 year B.Tech degree program can opt for a diploma at the end of 3 years after successfully completing the specified number of credits, subject to the following: (i) This exit option will be allowed only under exceptional circumstance and not as a matter of rule. (ii) The students opting for exit option shall inform the HoD in writing before the commencement of 5th semester examinations. (iii) HoD shall carefully consider the request and the reasons cited for it. (iv) HoD shall try to convince the student to continue with degree program only. (vi) In spite of all such efforts if the student wishes to exercise the exit option, the same may be granted by the Dean on the recommendation of the HoD.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R5.3",
+    "type": "unanswerable",
+    "must_include": []
+  }
+]

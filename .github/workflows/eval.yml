@@ -1,0 +1,28 @@
+name: llm-evals
+
+on:
+  pull_request:
+    paths: ["prompts/**", "app/**", "data/**", "tests/**", "scripts/**", "requirements.txt"]
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+concurrency:
+  group: llm-evals-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: pytest -x --timeout=300 tests/test_offline.py tests/test_eval.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODEL: gemini-3.1-flash-lite
+          JUDGE_MODEL: gemini-3.1-flash-lite
+          PROMPT_VERSION: v3
+          GOLDEN_FILE: data/golden_ci.json

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the minimum attendance required in each course?",
+    "context": "A student must maintain a minimum attendance record of at least 75% in individual courses. (i) Without the minimum attendance of 75%, in any course, students become ineligible to appear for the end semester examination in that course. (ii) His / Her registration for that course will be treated as cancelled, and he/she shall be awarded 'I' grade (I stands for Incomplete or registration cancelled for want of minimum attendance) in that course. This grade shall appear in the grade card until the course is successfully completed.",
+    "expected": "At least 75% in each individual course; below that the student cannot write the end semester exam for that course and gets an 'I' grade.",
+    "source": "R7.3",
+    "must_include": ["75%"],
+    "type": "normal"
+  },
+  {
+    "question": "What attendance code is given to a student with 88% attendance?",
+    "context": "R 7.2 Attendance Percentage & Code: The percentage of attendance, calculated up to the last instruction day, will be indicated by a code as follows: attendance rounded to 95% and above: code H; 85 to 94%: code 9; 75 to 84%: code 8; below 75%: code L.",
+    "expected": "Code 9 (85 to 94%).",
+    "source": "R7.2",
+    "must_include": ["9"],
+    "type": "normal"
+  },
+  {
+    "question": "What is the maximum attendance condonation that can be granted?",
+    "context": "R 7.5 Condonation of Attendance: In rare and genuine cases, a committee consisting of Head of the Department and Senior Faculty members of the concerned department will examine the case, based on the documents submitted by the student, facts and circumstances. Assessment will be done, by the committee, on the merit of the case and spell out their recommendation to the Dean CET. Based on the recommendation of the committee, Dean CET may then give condonation of attendance, only if he deems it fit and deserving but in any case, the condonation cannot exceed 10%.",
+    "expected": "Condonation cannot exceed 10%, and it is given by the Dean CET on the committee's recommendation only in rare and genuine cases.",
+    "source": "R7.5",
+    "must_include": ["10%"],
+    "type": "normal"
+  },
+  {
+    "question": "What is required to pass a course?",
+    "context": "R 8.2 Method of Awarding Letter Grades: The internal marks awarded to the students are first normalized and combined with the normalized marks of end-semester final examination. To 'Pass' a course with earnable credits a student has to score a minimum of 50% of the total normalized marks secured in both the continuous learning assessments and the end-semester final examination.",
+    "expected": "A minimum of 50% of the total normalized marks from the continuous learning assessments and the end-semester exam combined.",
+    "source": "R8.2",
+    "must_include": ["50%"],
+    "type": "normal"
+  },
+  {
+    "question": "Can a student with 70% attendance in a course write the end semester exam?",
+    "context": "A student must maintain a minimum attendance record of at least 75% in individual courses. (i) Without the minimum attendance of 75%, in any course, students become ineligible to appear for the end semester examination in that course. (ii) His / Her registration for that course will be treated as cancelled, and he/she shall be awarded 'I' grade (I stands for Incomplete or registration cancelled for want of minimum attendance) in that course. This grade shall appear in the grade card until the course is successfully completed. R 7.5 Condonation of Attendance: In rare and genuine cases, a committee consisting of Head of the Department and Senior Faculty members of the concerned department will examine the case, based on the documents submitted by the student, facts and circumstances. Assessment will be done, by the committee, on the merit of the case and spell out their recommendation to the Dean CET. Based on the recommendation of the committee, Dean CET may then give condonation of attendance, only if he deems it fit and deserving but in any case, the condonation cannot exceed 10%.",
+    "expected": "Not by default: below 75% makes them ineligible and they get an 'I' grade. Only in rare and genuine cases can the Dean CET grant condonation on the committee's recommendation, and it cannot exceed 10%.",
+    "source": "R7.3+R7.5",
+    "type": "tricky",
+    "must_include": ["10%"]
+  },
+  {
+    "question": "A student finishes B.Tech in 8 semesters with CGPA 8.3 but had an F grade in semester 3 that was cleared later. What class is awarded?",
+    "context": "R 8.8 (ii) B.Tech Degree with Class/Distinction. Students who successfully complete the Programme within the time duration of 8 semesters: CGPA >= 5.0 & < 6.0: Second Class; CGPA >= 6.0 & < 8.0: First Class; CGPA >= 8.0 (without 'Ab' or 'F' or 'I' or 'temporary withdrawal' in any Semester): First Class with Distinction; CGPA >= 8.0 (with 'Ab' or 'F' or 'I' in any Semester but obtained pass grade subsequently): First Class. Students who cannot complete the Programme in 8 semesters but complete it successfully within 9 semesters: CGPA >= 5.0 & < 6.0: Second Class; CGPA >= 6.0: First Class. Students who cannot complete the Programme in 9 semesters but complete it successfully within 12 semesters: CGPA >= 5.5: Second Class.",
+    "expected": "First Class, not First Class with Distinction, because of the earlier F grade.",
+    "source": "R8.8",
+    "type": "tricky",
+    "must_include": ["first class"]
+  },
+  {
+    "question": "How many credits does a course with 3 lecture hours, 1 tutorial hour and 2 practice hours per week carry?",
+    "context": "R 2.3 At College of Engineering and Technology, Learning Credits are earned by the learner based on the following pattern: 1 Hour of learning from a Lecture Session per week (L): 1 credit; 1 Hour of learning from a Tutorial Session per week (T): 1 credit; 1 Hour of learning from a Practice Session per week (P): 0.5 credit. (1 Hour of learning is usually a 50-60 minute duration)",
+    "expected": "5 credits (3 + 1 + 2 x 0.5).",
+    "source": "R2.3",
+    "type": "tricky",
+    "must_include": ["5"]
+  },
+  {
+    "question": "What is the annual tuition fee for B.Tech?",
+    "context": "R 4.1 Medium of Instruction: English is the medium of instruction, including for examination and project report. R 4.2 Mode of Instruction: The mode of instruction shall be through physical mode / blended (online / offline) mode, depending on the nature of the course and / or the guidelines of the statutory bodies or the Government. The annual tuition fee for the programme remains the same irrespective of the mode of instruction.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R4.2",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "How much is the fee for reviewing an answer script?",
+    "context": "R 8.4 Re-view of Answer scripts: In case any student feels aggrieved on the final outcome of the learning assessment in any THEORY course (Descriptive component only), the student shall apply to the Controller of Examinations, along with the prescribed fee, for the review of only the end-semester final examination answer scripts, within the stipulated time after the announcement of the results of the examinations. If any discrepancy is noticed during review the same shall be rectified and the originally awarded grade would be accordingly amended.",
+    "expected": "I don't know based on the provided context.",
+    "source": "R8.4",
+    "type": "unanswerable",
+    "must_include": []
+  },
+  {
+    "question": "Who is the current Dean of the College of Engineering and Technology?",
+    "context": "The office of The Dean, College of Engineering and Technology is responsible for the implementation of the decisions taken on academic matters by the Academic Council. The office receives, processes and maintains all records relating to the programmes including curricula, courses offered, academic calendar, registration, leave, assessments, and grades. Students can get information for various academic programmes, rules and regulations from the office of Dean, College of Engineering and Technology.",
+    "expected": "I don't know based on the provided context.",
+    "source": "Dean office",
+    "type": "unanswerable",
+    "must_include": []
+  }
+]

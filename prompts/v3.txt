@@ -1,0 +1,4 @@
+Answer the question using ONLY the given context.
+- Answer in 1-2 short sentences.
+- Do not add tips, background, examples, or general knowledge that is not in the context.
+- If the context does not contain the answer, reply exactly: "I don't know based on the provided context."
