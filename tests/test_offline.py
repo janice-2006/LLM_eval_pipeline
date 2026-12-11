@@ -1,9 +1,27 @@
+import json
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock
 
 from app import llm
-from app.metrics import must_include, unsupported_ratio
+from app.metrics import deterministic_checks, must_include, unsupported_ratio
 from scripts import run_eval
+
+
+def test_attendance_exam_case_does_not_require_unasked_condonation_limit():
+    golden_path = Path(__file__).resolve().parent.parent / "data" / "golden_ci.json"
+    item = json.loads(golden_path.read_text(encoding="utf-8"))[4]
+    answer = (
+        "A student with 70% attendance can only write the end semester exam if the Dean CET "
+        "grants a condonation of attendance based on a committee's recommendation. Otherwise, "
+        "the student is ineligible to appear for the examination."
+    )
+
+    result = deterministic_checks(
+        item["question"], item["context"], answer, item["expected"], item["must_include"], False
+    )
+
+    assert result["failures"] == []
 
 
 def test_required_facts_accept_alternatives_and_report_missing():
