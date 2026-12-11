@@ -190,7 +190,8 @@
     "source": "R7.3+R7.5",
     "type": "tricky",
     "must_include": [
-      "10%"
+      "ineligible",
+      "condonation"
     ]
   },
   {

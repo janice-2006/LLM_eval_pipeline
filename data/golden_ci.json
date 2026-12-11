@@ -37,7 +37,7 @@
     "expected": "Not by default: below 75% makes them ineligible and they get an 'I' grade. Only in rare and genuine cases can the Dean CET grant condonation on the committee's recommendation, and it cannot exceed 10%.",
     "source": "R7.3+R7.5",
     "type": "tricky",
-    "must_include": ["10%"]
+    "must_include": ["ineligible", "condonation"]
   },
   {
     "question": "A student finishes B.Tech in 8 semesters with CGPA 8.3 but had an F grade in semester 3 that was cleared later. What class is awarded?",
