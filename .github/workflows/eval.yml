@@ -3,7 +3,7 @@ name: llm-evals
 on:
   pull_request:
     paths: ["prompts/**", "app/**", "data/**", "tests/**", "scripts/**", "requirements.txt"]
-  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+  workflow_dispatch:
 
 concurrency:
   group: llm-evals-${{ github.event.pull_request.number || github.ref }}
@@ -12,18 +12,21 @@ concurrency:
 jobs:
   eval:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MODEL: gemini-3.1-flash-lite
+      JUDGE_MODEL: gemini-3.1-flash-lite
+      PROMPT_VERSION: v3
+      GOLDEN_FILE: data/golden_ci.json
+      MAX_RETRIES: "6"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - run: pytest --timeout=1200 --reruns 2 --reruns-delay 60 tests/test_offline.py 
-             tests/test_eval.py
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MODEL: gemini-3.1-flash-lite
-          JUDGE_MODEL: gemini-3.1-flash-lite
-          PROMPT_VERSION: v3
-          GOLDEN_FILE: data/golden_ci.json
+      - name: Preflight - is the Gemini API reachable?
+        run: python -c "from app.llm import chat; print(chat('Reply with the single word OK.', 'ping'))"
+      - name: Run evals
+        run: pytest --timeout=1200 --reruns 1 --reruns-delay 60 tests/test_offline.py tests/test_eval.py
