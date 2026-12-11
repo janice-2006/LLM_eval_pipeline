@@ -1,9 +1,22 @@
+import json
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock
 
 from app import llm
 from app.metrics import must_include, unsupported_ratio
 from scripts import run_eval
+
+
+def test_ci_attendance_case_asks_about_required_condonation_fact():
+    golden_file = Path(__file__).resolve().parents[1] / "data" / "golden_ci.json"
+    case = next(
+        item for item in json.loads(golden_file.read_text(encoding="utf-8"))
+        if item["source"] == "R7.3+R7.5"
+    )
+
+    assert "maximum attendance condonation" in case["question"]
+    assert "10%" in case["must_include"]
 
 
 def test_required_facts_accept_alternatives_and_report_missing():

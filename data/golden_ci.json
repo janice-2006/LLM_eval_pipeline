@@ -32,7 +32,7 @@
     "type": "normal"
   },
   {
-    "question": "Can a student with 70% attendance in a course write the end semester exam?",
+    "question": "Can a student with 70% attendance in a course write the end semester exam, and what is the maximum attendance condonation?",
     "context": "A student must maintain a minimum attendance record of at least 75% in individual courses. (i) Without the minimum attendance of 75%, in any course, students become ineligible to appear for the end semester examination in that course. (ii) His / Her registration for that course will be treated as cancelled, and he/she shall be awarded 'I' grade (I stands for Incomplete or registration cancelled for want of minimum attendance) in that course. This grade shall appear in the grade card until the course is successfully completed. R 7.5 Condonation of Attendance: In rare and genuine cases, a committee consisting of Head of the Department and Senior Faculty members of the concerned department will examine the case, based on the documents submitted by the student, facts and circumstances. Assessment will be done, by the committee, on the merit of the case and spell out their recommendation to the Dean CET. Based on the recommendation of the committee, Dean CET may then give condonation of attendance, only if he deems it fit and deserving but in any case, the condonation cannot exceed 10%.",
     "expected": "Not by default: below 75% makes them ineligible and they get an 'I' grade. Only in rare and genuine cases can the Dean CET grant condonation on the committee's recommendation, and it cannot exceed 10%.",
     "source": "R7.3+R7.5",
