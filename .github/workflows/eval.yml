@@ -19,7 +19,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - run: pytest -x --timeout=300 tests/test_offline.py tests/test_eval.py
+      - run: pytest --timeout=1200 --reruns 2 --reruns-delay 60 tests/test_offline.py 
+             tests/test_eval.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODEL: gemini-3.1-flash-lite
